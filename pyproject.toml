@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bimmer-engine"
+version = "1.0.0"
+description = "Standalone 500 Hz full-physics BMW engine simulator suite (N20B20O0; extensible to N55, N63, B48)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["n20*"]
